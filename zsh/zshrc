@@ -303,6 +303,18 @@ if [ -d ${HOME}/.zshrc.d/local ]; then
     mlog::print "Loaded local zsh includes"
 fi
 
+###################
+# Non-interactive #
+###################
+
+# zsh reads ~/.zshrc only for interactive shells, so this branch fires when
+# a tool sources it explicitly, e.g. Claude Code building its shell snapshot.
+# Interactive aliases (cp -i, sed=gsed, ...) and noclobber break automation.
+if [[ ! -o interactive ]]; then
+    unalias -a
+    unsetopt noclobber
+fi
+
 ####################
 # Finish & Cleanup #
 ####################
