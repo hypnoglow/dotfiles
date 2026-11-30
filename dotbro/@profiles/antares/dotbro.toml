@@ -10,8 +10,6 @@ backup = "$HOME/.dotfiles~"
 
 [mapping]
 
-"bin" = "bin"
-
 "shell/libraries" = ".sh"
 "shell/profile.d" = ".profile.d"
 "shell/profile" = ".profile"
