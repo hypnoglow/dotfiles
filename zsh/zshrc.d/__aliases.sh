@@ -252,8 +252,6 @@ alias gcp="gcloud"
 alias t="terraform"
 alias tf="terraform"
 
-alias pu="pulumi"
-
 #
 # Go tools
 #
